@@ -1,2 +1,2 @@
-Welcome to the Video-Background-Prompt wiki!
+
 `Design a 4K (3840x2160 pixels) virtual background for use in Zoom, Microsoft Teams, Google Meet, and NVIDIA Broadcast. The scene should reflect a clean, modern, and professional environment with soft natural lighting and a calming neutral palette (greys, whites, warm woods). Keep the center of the image visually clean to ensure the speaker remains the focus. Do not include any visible floors, desks, or foreground clutter. `
